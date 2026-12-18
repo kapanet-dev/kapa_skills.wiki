@@ -1,4 +1,4 @@
-[학습 허브](https://kapanet-dev.github.io/) · [MCP 설치](https://kapanet-dev.github.io/kapa_mcp/) · [자료 안내](https://kapanet-dev.github.io/resources/)
+[허브 홈](https://kapanet-dev.github.io/) · [MCP 설치](https://kapanet-dev.github.io/kapa_mcp/) · [자료 안내](https://kapanet-dev.github.io/resources/)
 
 > **이 위키와 정식 문서의 구분** — 정식 문서·절차는 [저장소 문서](https://kapanet-dev.github.io/kapa_skills/)가 기준입니다. 이 위키는 자주 묻는 질문·문제 해결·사용 사례처럼 자주 바뀌는 글을 모읍니다. 둘이 다르면 정식 문서를 따르고 이슈로 알려 주세요.
 
